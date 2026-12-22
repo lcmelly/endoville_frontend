@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useMemo, useState } from "react";
+import { createContext, useContext, useMemo, useState, useEffect, useCallback } from "react";
 
 export type LocationOption = "USA" | "Kenya";
 
@@ -31,14 +31,23 @@ const detectLocation = (): LocationOption => {
 };
 
 export const LocationProvider = ({ children }: { children: React.ReactNode }) => {
-  const [location, setLocation] = useState<LocationOption>(() => detectLocation());
+  const [location, updateLocation] = useState<LocationOption>("USA");
+  useEffect(() => {
+    let saved: string | null = null;
+    try { saved = localStorage.getItem("nuvita.country"); } catch {}
+    updateLocation(saved === "Kenya" || saved === "USA" ? saved : detectLocation());
+  }, []);
+  const setLocation = useCallback((option: LocationOption) => {
+    updateLocation(option);
+    try { localStorage.setItem("nuvita.country", option); } catch {}
+  }, []);
 
   const value = useMemo(
     () => ({
       location,
       setLocation,
     }),
-    [location]
+    [location, setLocation]
   );
 
   return <LocationContext.Provider value={value}>{children}</LocationContext.Provider>;

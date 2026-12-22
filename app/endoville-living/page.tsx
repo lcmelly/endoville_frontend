@@ -91,7 +91,7 @@ function EndovilleLivingPageContent() {
             )}
           >
             <div className="mb-6 flex items-center justify-between lg:hidden">
-              <span className="text-base font-semibold text-gray-900">Endoville Living</span>
+              <span className="text-base font-semibold text-gray-900">Nuvita Living</span>
               <button
                 type="button"
                 onClick={() => setFiltersOpen(false)}
@@ -101,7 +101,7 @@ function EndovilleLivingPageContent() {
               </button>
             </div>
 
-            <h2 className="text-2xl font-semibold tracking-tight text-gray-900">Endoville Living</h2>
+            <h2 className="text-2xl font-semibold tracking-tight text-gray-900">Nuvita Living</h2>
 
             <div className="mt-8">
               <Link
@@ -203,7 +203,7 @@ function EndovilleLivingPageContent() {
         <section className="min-w-0 space-y-8">
           <div className="rounded-[28px] border border-[#4C1C59]/10 bg-linear-to-r from-[#f7ecfb] via-[#f4efff] to-[#fff6ef] px-6 py-10 text-center shadow-sm lg:px-12">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#4C1C59]">
-              Endoville Living
+              Nuvita Living
             </p>
             <h1 className="mt-3 text-3xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
               Happier, Healthier Living, Delivered to your doorstep.

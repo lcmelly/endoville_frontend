@@ -128,7 +128,7 @@ export default function ContactForm({ siteKey }: ContactFormProps) {
   return (
     <div className="mx-auto w-full max-w-xl px-4 py-10">
       <div className="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm md:p-10">
-        <p className="text-sm font-semibold text-[#4C1C59]">Endoville Health</p>
+        <p className="text-sm font-semibold text-[#4C1C59]">Nuvita Naturals</p>
         <h1 className="mt-2 text-2xl font-semibold text-gray-900">Contact us</h1>
         <p className="mt-2 text-sm text-gray-500">
           Send a question, a note about an order, or anything else you need us to know.

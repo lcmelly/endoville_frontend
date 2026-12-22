@@ -19,7 +19,7 @@ describe("registerUser", () => {
   it("posts to the registration endpoint without auth headers", async () => {
     fetchMock.mockResolvedValueOnce({
       ok: true,
-      json: async () => ({
+      text: async () => JSON.stringify({
         message:
           "Registration successful. Please check your email for OTP to activate your account.",
         user: {
@@ -84,7 +84,7 @@ describe("activateUser", () => {
   it("posts to the activation endpoint without auth headers", async () => {
     fetchMock.mockResolvedValueOnce({
       ok: true,
-      json: async () => ({
+      text: async () => JSON.stringify({
         message: "Account activated successfully.",
         user: {
           id: 1,
@@ -143,7 +143,7 @@ describe("sendOtp", () => {
   it("posts to the send-otp endpoint without auth headers", async () => {
     fetchMock.mockResolvedValueOnce({
       ok: true,
-      json: async () => ({
+      text: async () => JSON.stringify({
         message: "OTP has been sent to your email address.",
       }),
     });
@@ -192,7 +192,7 @@ describe("requestLoginOtp", () => {
   it("posts to the request-login-otp endpoint without auth headers", async () => {
     fetchMock.mockResolvedValueOnce({
       ok: true,
-      json: async () => ({
+      text: async () => JSON.stringify({
         message: "OTP has been sent to your email address.",
         email: "user@example.com",
       }),
@@ -242,7 +242,7 @@ describe("loginUser", () => {
   it("posts to the login endpoint without auth headers", async () => {
     fetchMock.mockResolvedValueOnce({
       ok: true,
-      json: async () => ({
+      text: async () => JSON.stringify({
         user: {
           id: 1,
           email: "cheruiyotfabian@gmail.com",

@@ -564,6 +564,7 @@ function BasketPageContent() {
     return (
       <main className="container mx-auto px-4 py-16">
         <div className="rounded-2xl border border-dashed border-gray-200 bg-white p-10 text-center">
+          <img className="mx-auto mb-3 w-24" src="/android-chrome-512x512.png" alt="" />
           <h1 className="text-2xl font-semibold text-gray-900">Your basket is empty</h1>
           <p className="mt-2 text-sm text-gray-500">
             Browse products and add them to your basket.
