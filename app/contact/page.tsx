@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import ContactForm from "@/components/contact-form";
 
 export const metadata: Metadata = {
-  title: "Contact | Endoville Health",
-  description: "Send a question or a note about an order to Endoville Health.",
+  title: "Contact | Nuvita Naturals",
+  description: "Send a question or a note about an order to Nuvita Naturals.",
 };
 
 export default function ContactPage() {

@@ -5,7 +5,7 @@ export default function PrivacyPolicyPage() {
     <div className="min-h-screen bg-white px-4 py-12">
       <div className="mx-auto w-full max-w-4xl text-gray-800">
         <div className="space-y-3">
-          <p className="text-sm font-semibold text-[#4C1C59]">Endoville Health</p>
+          <p className="text-sm font-semibold text-[#4C1C59]">Nuvita Naturals</p>
           <h1 className="text-3xl font-bold text-gray-900">Privacy Policy</h1>
           <p className="text-sm text-gray-500">Effective date: March 17, 2026</p>
         </div>

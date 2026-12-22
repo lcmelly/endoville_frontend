@@ -97,7 +97,7 @@ function EndovilleLivingDetailPageContent() {
                 href="/endoville-living"
                 className="text-sm font-semibold text-[#4C1C59] hover:text-[#361340]"
               >
-                ← Back to Endoville Living
+                ← Back to Nuvita Living
               </Link>
             </div>
 

@@ -1,5 +1,5 @@
-import HomePageShell from "@/components/home-page-shell";
+import { ConnectedStorefront } from "@/components/nuvita/shop-layout";
 
 export default function Home() {
-  return <HomePageShell />;
+  return <ConnectedStorefront home />;
 }
